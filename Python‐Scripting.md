@@ -60,3 +60,8 @@ OK: Disk usage is normal.
 ## Interview Answer
 
 "I use Python's `shutil` module to monitor disk usage on Linux servers. The script calculates the percentage of used disk space and compares it with a configured threshold. If usage reaches or exceeds the threshold, it raises a warning. This helps identify disk capacity issues before they affect applications."
+
+
+---
+
+https://github.com/SeshadriRC/devops-cloud-interview-guide/blob/main/Interview-Experience/Practicals/08-python-file-processing-error.md
