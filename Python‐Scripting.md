@@ -1,4 +1,4 @@
-[Disk Usage Monitoring]()[text](url)
+[Disk Usage Monitoring](https://github.com/SeshadriRC/python-for-devops/wiki/Python%E2%80%90Scripting#disk-usage-monitoring)
 
 
 # Disk Usage Monitoring
